@@ -1,0 +1,44 @@
+{
+  "name": "trivena-admin-console-backend",
+  "version": "1.0.0",
+  "description": "Enterprise Standalone Backend API for TRIVENA Boutique Business Management Platform with AWS DynamoDB Single-Table Architecture",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "tsx tests/api.test.ts",
+    "test:ecosystem": "tsx tests/ecosystem.test.ts",
+    "test:all": "tsx tests/api.test.ts && tsx tests/ecosystem.test.ts",
+    "migrate": "tsx scripts/migrate.ts",
+    "seed": "tsx scripts/seed.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.693.0",
+    "@aws-sdk/client-s3": "^3.1177.0",
+    "@aws-sdk/lib-dynamodb": "^3.693.0",
+    "@aws-sdk/s3-request-presigner": "^3.1177.0",
+    "@supabase/supabase-js": "^2.46.1",
+    "@types/swagger-ui-express": "^4.1.8",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20.17.6",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
